@@ -1,4 +1,4 @@
-# ds3former-minimal
+# DS3former: Dual-Stream Semantic Separation Transformer for Single Image Reflection Separation
 
 Minimal open-source training/evaluation code for DS3Former-style single-image reflection removal.
 
